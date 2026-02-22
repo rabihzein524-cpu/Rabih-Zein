@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMNI AI Assistant</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #ff6bcb, #ff61a6);
+            animation: gradient 5s ease infinite;
+        }
+        @keyframes gradient {
+            0% {background: linear-gradient(45deg, #ff6bcb, #ff61a6);}
+            50% {background: linear-gradient(45deg, #6bffcb, #61ffa6);}
+            100% {background: linear-gradient(45deg, #ff6bcb, #ff61a6);}
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>OMNI AI Assistant</h1>
+        <div id="ai-modes">
+            <button onclick="loadMode('chat')">Chat</button>
+            <button onclick="loadMode('image')">Image Generation</button>
+            <button onclick="loadMode('code')">Code Assistant</button>
+            <button onclick="loadMode('voice')">Voice</button>
+            <button onclick="loadMode('research')">Deep Research</button>
+        </div>
+        <div id="messaging-system">
+            <input type="text" id="userMessage" placeholder="Type a message..." />
+            <button onclick="sendMessage()">Send</button>
+            <input type="file" id="fileUpload" />
+        </div>
+        <label for="voice-toggle">Voice Mode:</label>
+        <input type="checkbox" id="voice-toggle" />
+    </div>
+    <script>
+        function loadMode(mode) {
+            alert('Loading ' + mode + ' mode!');
+            // Additional functionality to load specific AI mode goes here.
+        }
+        function sendMessage() {
+            const message = document.getElementById('userMessage').value;
+            console.log('Sending message:', message);
+            // Functionality for sending message goes here.
+        }
+    </script>
+</body>
+</html>
